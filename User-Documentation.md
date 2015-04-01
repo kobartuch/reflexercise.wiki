@@ -1,0 +1,1 @@
+This page will house some FAQs which the user may have about installing and playing the game
