@@ -18,3 +18,6 @@
 
 7. When I try to run the game I get an error stating a required file could not be found. What do I do?
  A: This means you have either moved or deleted a dependency from the game folder. In order to run correctly, the game requires all files to be present in their correct place. To fix this, redownload the entire game folder from the project's main page and DO NOT delete or move any of the files.
+
+8. How do I report any bugs I run into?
+ A: There is a bug tracker set up <a href ="https://github.com/kobartuch/reflexercise/issues" title = "here">here</a>. A sample report is listed. 
