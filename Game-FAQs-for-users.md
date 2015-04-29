@@ -15,3 +15,6 @@
 
 6. My game crashes/hangs when starting. Help!
  A: This is usually caused by compiling the code using an older version of Python. For optimal results, please use Python v3.0 or higher, preferably v3.4.2. Please refer to the link above to download the correct version if needed.
+
+7. When I try to run the game I get an error stating a required file could not be found. What do I do?
+ A: This means you have either moved or deleted a dependency from the game folder. In order to run correctly, the game requires all files to be present in their correct place. To fix this, redownload the entire game folder from the project's main page and DO NOT delete or move any of the files.
